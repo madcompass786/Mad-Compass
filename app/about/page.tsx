@@ -32,7 +32,7 @@ const team = [
   },
   {
     name: "Mridul Rawat",
-    role: "COO",
+    role: "Business Manager",
     bio: "Bringing Calm to the chaos behind the scenes. Engineer with a nomad heart. He ties all loose ends with his attention to detail, discipline and dimples!",
   },
 ];
