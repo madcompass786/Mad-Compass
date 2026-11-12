@@ -11,8 +11,6 @@ import { siteContent } from "@/data/content";
 
 import { TrackedWhatsAppLink } from "@/components/sections/tracked-whatsapp-link";
 
-// testimonials data is used inside the TestimonialSection component
-
 const values = [
   "We begin by listening closely and shaping the trip around your travel style, budget, and rhythm.",
   "We do not push fixed itineraries. We build a personal holiday and refine it with you until it feels effortless.",
