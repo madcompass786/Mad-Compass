@@ -60,19 +60,19 @@ export default function ContactPage() {
                       <div className="flex items-start gap-3">
                         <Phone className="mt-1 size-4 shrink-0 text-[#c20b0b]" />
                         <a
-                          href={`tel:${siteContent.phone}`}
+                          href="+91 97111 93458"
                           className="hover:text-[#c20b0b]"
                         >
-                          {siteContent.phone}
+                          +91 97111 93458
                         </a>
                       </div>
                       <div className="flex items-start gap-3">
                         <Phone className="mt-1 size-4 shrink-0 text-[#c20b0b]" />
                         <a
-                          href="+91 97111 93458"
+                          href={`tel:${siteContent.phone}`}
                           className="hover:text-[#c20b0b]"
                         >
-                          +91 97111 93458
+                          {siteContent.phone}
                         </a>
                       </div>
                     </div>
