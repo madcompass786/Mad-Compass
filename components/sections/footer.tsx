@@ -29,9 +29,6 @@ export function Footer() {
             Kolkata - NBCC VIBGYOR TOWERS, New Town | +91 97111 93458
           </p>
           <p className="mt-1 text-sm leading-7 text-[#d7c6b3]">
-            Delhi - Sector 10, Rohini | +91 96540 16813
-          </p>
-          <p className="mt-1 text-sm leading-7 text-[#d7c6b3]">
             Dehradun - Sikka Kimaya Greens, Doon IT Park | +91 97111 93458
           </p>
           <p className="mt-1 text-sm text-[#d7c6b3]">hello@madcompass.com</p>

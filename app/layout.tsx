@@ -61,7 +61,7 @@ export default function RootLayout({
     "@type": "TravelAgency",
     name: "Mad Compass",
     url: "https://madcompass.com",
-    telephone: "+919654016813",
+    telephone: "+919711193458",
     email: "hello@madcompass.com",
     address: {
       "@type": "PostalAddress",
